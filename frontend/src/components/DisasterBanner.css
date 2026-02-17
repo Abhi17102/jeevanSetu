@@ -1,0 +1,20 @@
+.disaster-banner {
+  background: #dc2626;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  animation: pulse-bg 2s ease-in-out infinite;
+}
+
+.disaster-icon {
+  font-size: 1.25rem;
+}
+
+@keyframes pulse-bg {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.9; }
+}
